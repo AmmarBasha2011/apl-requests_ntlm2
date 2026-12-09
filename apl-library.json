@@ -1,20 +1,20 @@
 {
-  "name": "requests_ntlm2",
-  "package": "requests-ntlm2",
-  "version": "1.0.0",
-  "title": "مكتبة requests_ntlm2 — مكتبة requests_ntlm2 للغة APL للغة APL",
-  "description": "مكتبة requests_ntlm2 للغة APL. كلمات عربية للغة APL تلف حزمة requests_ntlm2.",
-  "entry": "requests_ntlm2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "requests-ntlm2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "requests_ntlm2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-requests_ntlm2"
+ "name": "requests_ntlm2",
+ "package": "requests-ntlm2",
+ "version": "1.0.0",
+ "title": "مكتبة requests_ntlm2 للغة APL",
+ "description": "مكتبة requests_ntlm2 للغة APL. كلمات عربية للغة APL تلف حزمة requests_ntlm2.",
+ "entry": "requests_ntlm2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "requests-ntlm2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "requests_ntlm2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-requests_ntlm2"
 }
