@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة requests_ntlm2 للغة APL
 
 مكتبة requests_ntlm2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `requests_ntlm2`.
